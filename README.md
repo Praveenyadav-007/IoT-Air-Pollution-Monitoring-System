@@ -75,5 +75,4 @@ An **IoT-based environmental monitoring project** using **ESP8266**, **DHT11**, 
 ---
 
 
-IoT | Embedded Systems | Data Science  
-🌐 GitHub: [your-github-username](https://github.com/your-github-username)
+
